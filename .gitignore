@@ -1,0 +1,6 @@
+# Betik tarafından üretilen çıktı dosyaları
+eksi_f1_sozluk.txt
+
+# Python'un oluşturduğu geçici dosyalar
+__pycache__/
+*.pyc
